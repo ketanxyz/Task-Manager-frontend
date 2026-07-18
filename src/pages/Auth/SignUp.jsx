@@ -82,6 +82,7 @@ const SignUp = () => {
           <Input label="Email Address" type="email" value={email} onChange={e => setEmail(e.target.value)} placeholder="john@example.com" />
           <Input label="Password" type="password" value={password} onChange={e => setPassword(e.target.value)} placeholder="Min. 6 characters" />
           <Input label="Admin Invite Token (Optional)" value={adminToken} onChange={e => setAdminToken(e.target.value)} placeholder="Enter admin token if you have one" />
+          <p className="text-xs text-slate-500 mt-2">Use <span className="font-semibold">ADMIN TOKEN: 4588944</span> to create an admin account.</p>
           <button type="submit" disabled={loading}
             className="w-full bg-[#1368EC] text-white py-3.5 rounded-xl font-semibold text-sm hover:bg-blue-700 transition-all mt-2 disabled:opacity-60">
             {loading ? "Creating..." : "CREATE ACCOUNT"}
